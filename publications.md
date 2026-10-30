@@ -12,6 +12,12 @@ output:
 <div class="year-border" markdown="1">
 ## Preprints
 
+**HERA: Assessing an Autonomous Agent for Quantum Device Measurement**<br/>
+Zachary W. Gomez, Nathan Bittner, Jordan T. McCourt, Qingrui Cao, Sandesh S. Kalantre, Benjamin H. Alexander, Zhiren Zheng, Kenji Watanabe, Takashi Taniguchi, Aaron Sharpe<br/>
+arXiv:2610.39074<br/>
+[PDF]({{ site.url }}/papers/2610.39074v1.pdf) &nbsp; &nbsp;
+[arXiv](https://arxiv.org/abs/2610.39074) &nbsp; &nbsp;
+
 **Quantized Transport through a Supermoiré Chern Mosaic**<br/>
 Li-Qiao Xia\*, Aviram Uri\*, Zachary W. Gomez, Molly P. Andersen, Julian May-Mann, Kenji Watanabe, Takashi Taniguchi, Trithep Devakul, Yves H. Kwan, Pablo Jarillo-Herrero, Aaron Sharpe<br/>
 arXiv:2608.26252<br/>
