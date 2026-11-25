@@ -60,6 +60,12 @@ arXiv:2509.03583<br/>
 <div class="year-border" markdown="1">
 ## 2026
 
+**Unconventional resistivity reduction in NbP semimetal nanoribbons**<br/>
+Haotian Su, Sauviz Alaei, Áshildur Friðriksdóttir, Sydney Fultz-Waters, Hyeonhu Bae, Xiangjin Wu, Yufei Zhao, Donglai Zhong, Tara Peña, Matthew J. Hurley, Yujun Deng, Sandesh S. Kalantre, Andrew J. Barnum, Gregory Pitner, Sam Vaziri, Xinyu Bao, Zhi-Xun Shen, David Goldhaber-Gordon, Paul C. McIntyre, Shan X. Wang, Aaron Sharpe, Yuri Suzuki, Binghai Yan, Eric Pop<br/>
+Nature 659, 979–986 (2026)<br/>
+[Nature](https://doi.org/10.1038/s41586-026-11288-8) &nbsp; &nbsp;
+[NYT](https://www.nytimes.com/2026/11/25/science/chips-wires-copper-niobium.html?unlocked_article_code=1.TFE.beRz.0T4hF8RDsfkP) &nbsp; &nbsp;
+
 **Extended Fractional Hofstadter States at High Field in Twisted Bilayer Graphene Above the Magic Angle**<br/>
 Joe Finney\*, Aaron Sharpe\*, Linsey K. Rodenbach, Jian Kang, Xiaoyu Wang, Kenji Watanabe, Takashi Taniguchi, Marc A. Kastner, Oskar Vafek, David Goldhaber-Gordon<br/>
 PNAS 123, e2602080123 (2026)<br/>
