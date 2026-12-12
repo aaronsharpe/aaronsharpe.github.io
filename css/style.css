@@ -136,6 +136,6 @@ img { border-radius: 2px; }
 
 /* Archive: one line per post */
 .archive-list { list-style: none; margin: 0 0 24px; }
-.archive-list li { display: flex; gap: 24px; align-items: baseline; padding: 6px 0; }
-.archive-list .post-meta { flex: 0 0 64px; }
+.archive-list li { display: flex; gap: 40px; align-items: baseline; padding: 8px 0; }
+.archive-list .post-meta { flex: 0 0 72px; white-space: nowrap; }
 .year-border .archive-list a { font-family: var(--sans); font-size: 17px; letter-spacing: 0; text-transform: none; }
