@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Science news is moving to the group site"
-date:   2026-12-11
+date:   2025-10-04
 categories: news
 ---
 
