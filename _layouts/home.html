@@ -12,7 +12,7 @@ layout: default
   {%- if site.posts.size > 0 -%}
     <!--<h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>-->
     <ul class="post-list">
-      {%- for post in site.posts -%}
+      {%- for post in site.posts limit: 5 -%}
       <li class="post-item">
         <h3>
           <a class="post-link" href="{{ post.url | relative_url }}">
@@ -25,6 +25,10 @@ layout: default
       </li>
       {%- endfor -%}
     </ul>
+
+    {%- if site.posts.size > 5 -%}
+    <p class="older-posts"><a href="{{ "/archive/" | relative_url }}">All posts →</a></p>
+    {%- endif -%}
 
     <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p>
   {%- endif -%}
