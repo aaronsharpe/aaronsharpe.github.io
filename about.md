@@ -7,114 +7,40 @@ output:
   html_document: default
   pdf_document: default
 ---
-<style>
-  .center-image
-  {
-    margin: 0 auto;
-    display: block;
-  }
-</style>
 
-![image](/img/dsc_0032b.jpg){: .center-image }
+<img class="about-photo" src="/img/dsc_0032b.jpg" alt="Aaron Sharpe">
 
-<div style="text-align: center;">
-  <a href="/files/CV.pdf">Full CV</a>
+<p><a class="button" href="/files/CV.pdf">Full CV →</a></p>
+
+<div class="cv">
+
+<h2>Contact Information</h2>
+<dl>
+  <dt>email</dt><dd><a href="mailto:aaron@aaronsharpe.science">aaron@aaronsharpe.science</a></dd>
+  <dt>github</dt><dd><a href="https://github.com/aaronsharpe">aaronsharpe</a></dd>
+  <dt>ORCID</dt><dd><a href="https://orcid.org/0000-0002-4260-8546">0000-0002-4260-8546</a></dd>
+</dl>
+
+<h2>Current Position</h2>
+<dl>
+  <dt>2024&ndash;present</dt><dd>SIMES Associate Scientist, Stanford University</dd>
+</dl>
+
+<h2>Education</h2>
+<dl>
+  <dt>2014&ndash;2020</dt><dd>Ph.D in Applied Physics, Stanford University, <a href="https://ggg.stanford.edu/">Goldhaber-Gordon Group</a></dd>
+  <dt>2010&ndash;2014</dt><dd>B.S. in Physics, Rice University</dd>
+</dl>
+
+<h2>Former Positions</h2>
+<dl>
+  <dt>2023&ndash;2024</dt><dd>Visiting Scientist, MIT</dd>
+  <dt>2020&ndash;2023</dt><dd>Truman Fellow, Sandia National Lab</dd>
+  <dt>2013</dt><dd>SURF Student, <a href="https://microdevices.jpl.nasa.gov/">Microdevices Laboratory</a>, NASA JPL</dd>
+  <dt>2012&ndash;2014</dt><dd>Undergraduate Researcher, <a href="https://www.brown.edu/research/labs/mittleman/">Mittleman Group</a>, Rice University</dd>
+  <dt>2012</dt><dd>NSF REU Student, <a href="https://jila.colorado.edu/jin/">Jin Group</a>, University of Colorado at Boulder</dd>
+  <dt>2011&ndash;2012</dt><dd>Undergraduate Researcher, <a href="http://atomcool.rice.edu/">Hulet Group</a>, Rice University</dd>
+  <dt>2011</dt><dd>NSF REU Student, <a href="https://nagelgroup.uchicago.edu/Nagel-Group/index.html">Nagel Group</a>, University of Chicago</dd>
+</dl>
+
 </div>
-
-**Contact Information:**
-
-<table style="width: 100%; border-collapse: collapse; border: none; margin-top: -20px;">
-  <colgroup>
-    <col span="1" style="width: 15;">
-    <col span="1" style="width: 85%;">
-  </colgroup>
-
-  <tbody>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">email:</td>
-      <td style="border: none;"> <a href="mailto:aaron@aaronsharpe.science"> aaron@aaronsharpe.science</a></td>
-    </tr>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">github:</td>
-      <td style="border: none;"> <a href="https://github.com/aaronsharpe"> aaronsharpe</a></td>
-    </tr>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">ORCID:</td>
-      <td style="border: none;"> <a href="https://orcid.org/0000-0002-4260-8546"> 0000-0002-4260-8546</a></td>
-    </tr>
-  </tbody>
-</table>
-
-**Current Position:**
-
-<table style="width: 100%; border-collapse: collapse; border: none; margin-top: -20px;">
-  <colgroup>
-    <col span="1" style="width: 15;">
-    <col span="1" style="width: 85%;">
-  </colgroup>
-
-  <tbody>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">2024-</td>
-      <td style="border: none;">SIMES Associate Scientist, Stanford University</td>
-    </tr>
-  </tbody>
-</table>
-
-**Education:**
-<table style="width: 100%; border-collapse: collapse; border: none; margin-top: -20px;">
-  <colgroup>
-    <col span="1" style="width: 15;">
-    <col span="1" style="width: 85%;">
-  </colgroup>
-
-  <tbody>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">2014-20</td>
-      <td style="border: none;"> Ph.D in Applied Physics, Stanford University, <a href="https://ggg.stanford.edu/"> Goldhaber-Gordon Group</a></td>
-    </tr>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">2010-14</td>
-      <td style="border: none;"> B.S. in Physics, Rice University</td>
-    </tr>
-  </tbody>
-</table>
-
-**Former Positions:**
-<table style="width: 100%; border-collapse: collapse; border: none; margin-top: -20px;">
-  <colgroup>
-    <col span="1" style="width: 15;">
-    <col span="1" style="width: 85%;">
-  </colgroup>
-
-  <tbody>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">2023-2024</td>
-      <td style="border: none;">Visiting Scientist, MIT</td>
-    </tr>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">2020-2023</td>
-      <td style="border: none;">Truman Fellow, Sandia National Lab</td>
-    </tr>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">2013</td>
-      <td style="border: none;"> SURF Student, <a href="https://microdevices.jpl.nasa.gov/"> Microdevices Laboratory</a>, NASA JPL</td>
-    </tr>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">2012-14</td>
-      <td style="border: none;"> Undergraduate Researcher, <a href="https://www.brown.edu/research/labs/mittleman/"> Mittleman Group</a>, Rice University</td>
-    </tr>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">2012</td>
-      <td style="border: none;"> NSF REU Student, <a href="https://jila.colorado.edu/jin/"> Jin Group</a>, University of Colorado at Boulder</td>
-    </tr>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">2011-12</td>
-      <td style="border: none;"> Undergraduate Researcher, <a href="http://atomcool.rice.edu/"> Hulet Group</a>, Rice University</td>
-    </tr>
-    <tr style="border: none; background:transparent;">
-      <td style="border: none;">2011</td>
-      <td style="border: none;"> NSF REU Student, <a href="https://nagelgroup.uchicago.edu/Nagel-Group/index.html"> Nagel Group</a>, University of Chicago</td>
-    </tr>
-  </tbody>
-</table>
